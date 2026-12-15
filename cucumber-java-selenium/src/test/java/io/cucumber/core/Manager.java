@@ -5,7 +5,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class Manager {
 
-  //Used as a stash for any data that needs shared across steps
+  //Used as a stash for any io.cucumber.data that needs shared across steps
   final HashMap<String, Object> stash;
 
   private ChromeDriver driver;

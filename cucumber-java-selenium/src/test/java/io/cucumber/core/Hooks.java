@@ -12,6 +12,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.logging.LogType;
 import org.openqa.selenium.logging.LoggingPreferences;
 
+
 public class Hooks extends Context {
 
   public Hooks(Manager manager) {
@@ -46,5 +47,4 @@ public class Hooks extends Context {
     getDriver().quit();
     System.out.println("Quit driver");
   }
-
 }
